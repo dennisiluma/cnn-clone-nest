@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Breaking News Alert</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        .email-wrapper {
+            max-width: 600px;
+            margin: 20px auto;
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: #cc0000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            padding: 30px 20px;
+        }
+
+        .alert-badge {
+            display: inline-block;
+            background: #ffebee;
+            color: #cc0000;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            padding: 4px 8px;
+            border-radius: 2px;
+            margin-bottom: 15px;
+        }
+
+        .headline {
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 1.4;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .cta-button {
+            background: #cc0000;
+            color: #fff !important;
+            text-decoration: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            color: #666;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer a {
+            color: #666;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-wrapper">
+        <div class="header">NEWS PORTAL ALERT</div>
+        <div class="content">
+            <span class="alert-badge">Breaking News</span>
+            <div class="headline">{{articleTitle}}</div>
+            <p style="font-size: 15px; line-height: 1.5; color: #444;">
+                A new story has just been published on our platform. Read the full coverage now by clicking the link
+                below.
+            </p>
+            <div class="cta-container">
+                <a href="{{articleUrl}}" class="cta-button" target="_blank" rel="noopener noreferrer">Read Full
+                    Story</a>
+            </div>
+        </div>
+        <div class="footer">
+            <p>You received this email because you subscribed to CNN News Alerts.</p>
+            <p><a href="{{unsubscribeUrl}}" target="_blank" rel="noopener noreferrer">Unsubscribe from these alerts</a>
+            </p>
+            <p>&copy; 2026 News Portal. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+
+</html>

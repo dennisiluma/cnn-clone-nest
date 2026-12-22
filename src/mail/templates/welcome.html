@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to News Portal</title>
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        .email-wrapper {
+            max-width: 600px;
+            margin: 20px auto;
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+
+        .header {
+            background: #cc0000;
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .content {
+            padding: 30px 20px;
+        }
+
+        .welcome-title {
+            font-size: 22px;
+            font-weight: bold;
+            line-height: 1.4;
+            margin-bottom: 20px;
+            color: #111;
+        }
+
+        .cta-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .cta-button {
+            background: #cc0000;
+            color: #fff !important;
+            text-decoration: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .footer {
+            background: #f8f9fa;
+            color: #666;
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            border-top: 1px solid #e0e0e0;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="email-wrapper">
+        <div class="header">NEWS PORTAL</div>
+        <div class="content">
+            <div class="welcome-title">Welcome, {{username}}!</div>
+            <p style="font-size: 15px; line-height: 1.5; color: #444;">
+                Thank you for creating an account with us. You now have full access to browse breaking headlines, save
+                your favorite stories, and join the conversation in the comments.
+            </p>
+            <p style="font-size: 15px; line-height: 1.5; color: #444;">
+                Stay informed with real-time reporting across politics, technology, business, and world news.
+            </p>
+            <div class="cta-container">
+                <a href="{{loginUrl}}" class="cta-button" target="_blank" rel="noopener noreferrer">Explore Latest
+                    News</a>
+            </div>
+        </div>
+        <div class="footer">
+            <p>You received this email because you registered on our platform.</p>
+            <p>&copy; 2026 News Portal. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+
+</html>
